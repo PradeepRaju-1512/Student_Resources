@@ -1,1 +1,74 @@
+.top{
+    text-transform: uppercase;
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 25px;
+    font-size: 1.1rem;
+    line-height: 1.3;
+    padding-bottom: 0;
+}
 
+
+body{
+    background-color: #0B1120;
+    color: #E2E8F0;
+     font-family: 'Inter', sans-serif;
+}
+
+.course-title{
+    color: #E2E8F0;
+    margin: 0 0 20px 0;
+    padding: 10px;
+    text-transform: uppercase; 
+    font-size: 2.2rem;
+    line-height: 1.2;   
+}
+
+.topics-table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.topics-table th,
+.topics-table td{
+    border: 1px solid #475569;
+    padding: 12px;
+}
+
+.topics-table th{
+    background-color: #334155;
+    color: #F8FAFC;
+}
+
+.course-section{
+    background-color: #1E293B;
+    border-left: 6px solid #94A3B8;
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(220, 220, 224, 0.35);
+}
+
+
+a{
+    color: #60A5FA;
+}
+
+
+.topics-table tr:nth-child(even){
+    background-color:#24324A;
+}
+.syllabus-link{
+    display:inline-block;
+    margin-top:10px;
+    padding:10px 20px;
+    background:#5973ab;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+}
+
+.syllabus-link:hover{
+    background:#1D4ED8;
+}
